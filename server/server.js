@@ -17,7 +17,7 @@ await connectDB()
 app.use(express.json())
 app.use(
   cors({
-    origin: ["https://resume-builder-psi-blush.vercel.app", "https://resume-builders-fawn.vercel.app", "http://localhost:5173", "http://localhost:5174"],
+    origin: ["https://resume-builders-fawn.vercel.app", "http://localhost:5173", "http://localhost:5174"],
     credentials: true
   })
 );
